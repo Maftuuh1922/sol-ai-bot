@@ -432,6 +432,14 @@
    "ai": 1000000,
    "bench": 1000000,
    "hold": 592547
+  },
+  {
+   "t": 1797731868,
+   "date": "2026-12-19",
+   "close": 1109226.0,
+   "ai": 1000000,
+   "bench": 1000000,
+   "hold": 597517
   }
  ],
  "log": [
@@ -1805,19 +1813,38 @@
    "error": null,
    "mode": "PAPER",
    "ran_at": "2026-12-19T00:34:40Z"
+  },
+  {
+   "candle": "2026-12-19T00:00Z",
+   "date": "2026-12-19",
+   "tf": "1d",
+   "close": 1109226.0,
+   "strategy": "ai_supertrend",
+   "signal": "OUT",
+   "ai_target": 0.0,
+   "target": 0.0,
+   "cap": 0.761,
+   "final": 0.0,
+   "confidence": "high",
+   "reason": "Supertrend masih DOWN (>60 candle) dengan harga di bawah garis supertrend (1.213.817), EMA50, dan EMA200; momentum 30d/90d tetap sangat negatif (-17%/-43%) dan drawdown -49%. Rebound 7d (+5,4%) dari low belum mengubah struktur tren, jadi tetap 0 eksposur sampai supertrend benar-benar flip ke UP.",
+   "provider": "gonka:zai-org/GLM-5.3-Flash",
+   "provider_label": "Gonka · zai-org/GLM-5.3-Flash",
+   "action": "HOLD",
+   "bench_action": "HOLD",
+   "supertrend": "DOWN",
+   "blocked": null,
+   "trend": {
+    "ma": 200,
+    "ok": false,
+    "close": 1113667.0,
+    "sma": 1530588
+   },
+   "error": null,
+   "mode": "PAPER",
+   "ran_at": "2026-12-20T01:57:48Z"
   }
  ],
  "events": [
-  {
-   "id": "ev105",
-   "seq": 105,
-   "ts": 1793429615,
-   "at": "2026-10-31T06:53:35Z",
-   "type": "fallback",
-   "title": "Agen AI → aturan",
-   "body": "gonka:zai-org/GLM-5.3-Flash -> TimeoutError: The read operation timed out",
-   "mode": "PAPER"
-  },
   {
    "id": "ev106",
    "seq": 106,
@@ -3807,18 +3834,28 @@
    "title": "Agen · 4h · Gonka · zai-org/GLM-5.3-Flash",
    "body": "SOL flat +0.25 → HOLD; BTC flat +0.20 → veto: Koordinator: flat (tidak ada sinyal cukup kuat); ETH flat +0.23 → HOLD",
    "mode": "PAPER"
+  },
+  {
+   "id": "ev305",
+   "seq": 305,
+   "ts": 1797731982,
+   "at": "2026-12-20T01:59:42Z",
+   "type": "agent",
+   "title": "Agen · 4h · Cadangan · aturan",
+   "body": "SOL flat +0.39 → HOLD; BTC flat +0.35 → veto: Koordinator: flat (tidak ada sinyal cukup kuat); ETH flat +0.36 → HOLD",
+   "mode": "PAPER"
   }
  ],
- "event_seq": 304,
+ "event_seq": 305,
  "last_candle": {
-  "1d": "2026-12-18T00:00Z"
+  "1d": "2026-12-19T00:00Z"
  },
  "kill": null,
  "config_warnings": [],
  "mode": "PAPER",
  "requested_mode": "PAPER",
- "price": 1113287.0,
- "price_at": "2026-12-19T23:06:19Z",
+ "price": 1109226.0,
+ "price_at": "2026-12-20T01:57:48Z",
  "status": "active",
  "summary": {
   "paper": {
@@ -3842,25 +3879,24 @@
  },
  "market": {
   "timeframe": "1d",
-  "candle_time": "2026-12-18T00:00Z",
-  "date": "2026-12-18",
-  "close_idr": 1065434.0,
+  "candle_time": "2026-12-19T00:00Z",
+  "date": "2026-12-19",
+  "close_idr": 1113667.0,
   "supertrend": "DOWN",
   "supertrend_line_idr": 1213817,
   "bars_since_trend_flip": ">60",
-  "ema50_idr": 1310428,
-  "ema200_idr": 1530792,
-  "rsi14": 37.5,
-  "atr14_pct": 6.5,
-  "daily_atr14_pct": 6.5,
-  "realized_vol_30d_annual_pct": 76.7,
-  "ret_7d_pct": 0.66,
-  "ret_30d_pct": -20.95,
-  "ret_90d_pct": -45.3,
-  "ret_10bars_pct": -3.06,
-  "drawdown_from_365d_high_pct": -51.17,
+  "ema50_idr": 1302711,
+  "ema200_idr": 1521899,
+  "rsi14": 43.9,
+  "atr14_pct": 6.09,
+  "daily_atr14_pct": 6.09,
+  "realized_vol_30d_annual_pct": 78.8,
+  "ret_7d_pct": 5.4,
+  "ret_30d_pct": -17.08,
+  "ret_90d_pct": -42.98,
+  "ret_10bars_pct": -3.03,
+  "drawdown_from_365d_high_pct": -48.96,
   "last_10_closes_idr": [
-   1148483,
    1068800,
    1058427,
    1056594,
@@ -3869,17 +3905,18 @@
    1014301,
    1002939,
    1036262,
-   1065434
+   1065434,
+   1113667
   ]
  },
- "updated_at": "2026-12-19T00:34:40Z",
+ "updated_at": "2026-12-20T01:57:48Z",
  "venue": "both",
  "perps": {
   "version": 1,
   "mode": "PAPER",
   "book": {
    "start_usd": 250.0,
-   "balance": 242.21447584592042,
+   "balance": 242.21276874900502,
    "positions": {
     "SOL": {
      "id": "P1797680904-58",
@@ -3898,7 +3935,7 @@
      "r_dist": 2.950308552213137,
      "opened_at": 1797680904,
      "fees": 0.0217933578,
-     "funding": 0.00615686136995208,
+     "funding": 0.006769868131630067,
      "be_moved": false,
      "reason": "multi-agen +0.46"
     },
@@ -3919,7 +3956,7 @@
      "r_dist": 84.80326692828226,
      "opened_at": 1797680904,
      "fees": 0.019713941999999995,
-     "funding": 0.0065325388290562785,
+     "funding": 0.0076266289827746,
      "be_moved": false,
      "reason": "multi-agen +0.46"
     }
@@ -4808,66 +4845,66 @@
     }
    ],
    "fees_paid": 1.0460897073903281,
-   "funding_paid": -0.6244390186075749,
+   "funding_paid": -0.6227319216921786,
    "seq": 61,
    "day": "2026-12-20",
    "day_start_eq": 241.0695866980301,
    "daily_block": null,
    "loss_base": 250.0,
    "kill": null,
-   "last_funding_hour": 499367
+   "last_funding_hour": 499369
   },
-  "last_candle": "2026-12-19T16:00Z|SOL,BTC,ETH",
+  "last_candle": "2026-12-19T20:00Z|SOL,BTC,ETH",
   "latest": {
    "SOL": {
     "coin": "SOL",
-    "ts": 1797711007,
-    "price": 59.6535,
+    "ts": 1797731868,
+    "price": 60.055,
     "votes": {
      "trend": {
       "dir": "flat",
       "conf": 0.5,
-      "reason": "Harga di atas EMA20/50, supertrend UP, tapi di bawah EMA200",
-      "source": "llm"
+      "reason": "Tren campur (Supertrend vs EMA200 berlawanan)",
+      "source": "rule"
      },
      "momentum": {
       "dir": "long",
-      "conf": 0.8,
-      "reason": "RSI 63, MACD positif, ROC kuat, momentum bullish sehat",
-      "source": "llm"
+      "conf": 0.9,
+      "reason": "RSI 65.4, MACD positif, ROC20 +12.3%",
+      "source": "rule"
      },
      "regime": {
-      "dir": "flat",
-      "conf": 0.55,
-      "reason": "Efficiency ratio rendah, pasar choppy, volatilitas menurun",
-      "source": "llm"
+      "dir": "long",
+      "conf": 0.85,
+      "reason": "Rezim trending (ER 0.51), ikut arah 20 bar",
+      "source": "rule"
      },
      "funding": {
       "dir": "flat",
-      "conf": 0.5,
-      "reason": "Funding moderat, OI turun, tidak ramai",
-      "source": "llm"
+      "conf": 0.3,
+      "reason": "Funding netral (6%/thn)",
+      "source": "rule"
      },
      "sentiment": {
       "dir": "long",
       "conf": 0.55,
-      "reason": "Extreme fear 12, kontrarian bullish, membaik dari 10",
-      "source": "llm"
+      "reason": "Extreme fear (13): kontrarian beli",
+      "source": "rule"
      },
      "liquidity": {
       "dir": "long",
-      "conf": 0.35,
-      "reason": "Imbalance bid positif, spread tipis, volume di bawah rata-rata",
-      "source": "llm"
+      "conf": 0.31,
+      "reason": "Kedalaman ±1% condong bid (+0.31)",
+      "source": "rule"
      }
     },
     "coordinator": {
      "direction": "flat",
-     "score": 0.25,
-     "confidence": 0.31,
-     "longs": 3,
+     "score": 0.394,
+     "confidence": 0.49,
+     "longs": 4,
      "shorts": 0,
-     "reason": "Skor +0.25 (ambang ±0.4); 3 long, 0 short, 3 flat"
+     "reason": "Skor +0.39 (ambang ±0.4); 4 long, 0 short, 2 flat"
     },
     "risk": {
      "approved": false,
@@ -4877,68 +4914,68 @@
     },
     "action": "HOLD",
     "features": {
-     "rsi14": 63.7,
-     "atr_pct": 2.22,
-     "efficiency_ratio": 0.32,
+     "rsi14": 65.4,
+     "atr_pct": 2.13,
+     "efficiency_ratio": 0.51,
      "supertrend": "UP",
-     "funding_apr_pct": 6.0,
-     "oi_change_24h_pct": -3.26,
-     "fear_greed": 12,
-     "book_imbalance": 0.304,
+     "funding_apr_pct": 5.6,
+     "oi_change_24h_pct": -0.54,
+     "fear_greed": 13,
+     "book_imbalance": 0.308,
      "spread_bps": 0.17,
-     "roc20_pct": 8.18
+     "roc20_pct": 12.34
     },
-    "source": "Gonka · zai-org/GLM-5.3-Flash"
+    "source": "Cadangan · aturan"
    },
    "BTC": {
     "coin": "BTC",
-    "ts": 1797711007,
-    "price": 46867.5,
+    "ts": 1797731868,
+    "price": 47007.5,
     "votes": {
      "trend": {
       "dir": "flat",
       "conf": 0.5,
-      "reason": "Di atas EMA20/50, supertrend UP, jauh di bawah EMA200",
-      "source": "llm"
+      "reason": "Tren campur (Supertrend vs EMA200 berlawanan)",
+      "source": "rule"
      },
      "momentum": {
       "dir": "long",
-      "conf": 0.7,
-      "reason": "RSI 58, MACD positif, ROC moderat, bullish tapi melambat",
-      "source": "llm"
+      "conf": 0.83,
+      "reason": "RSI 59.7, MACD positif, ROC20 +9.9%",
+      "source": "rule"
      },
      "regime": {
-      "dir": "flat",
-      "conf": 0.55,
-      "reason": "ER 0.32 choppy, ATR di bawah median",
-      "source": "llm"
+      "dir": "long",
+      "conf": 0.85,
+      "reason": "Rezim trending (ER 0.51), ikut arah 20 bar",
+      "source": "rule"
      },
      "funding": {
       "dir": "flat",
-      "conf": 0.45,
-      "reason": "Funding APR 10.9% mulai tinggi, premium negatif, hati-hati",
-      "source": "llm"
+      "conf": 0.3,
+      "reason": "Funding netral (11%/thn)",
+      "source": "rule"
      },
      "sentiment": {
       "dir": "long",
       "conf": 0.55,
-      "reason": "Fear ekstrem 12, kontrarian bullish ringan",
-      "source": "llm"
+      "reason": "Extreme fear (13): kontrarian beli",
+      "source": "rule"
      },
      "liquidity": {
       "dir": "flat",
-      "conf": 0.4,
-      "reason": "Imbalance netral, spread tipis, volume rendah",
-      "source": "llm"
+      "conf": 0.3,
+      "reason": "Likuiditas seimbang",
+      "source": "rule"
      }
     },
     "coordinator": {
      "direction": "flat",
-     "score": 0.195,
-     "confidence": 0.24,
-     "longs": 2,
+     "score": 0.348,
+     "confidence": 0.44,
+     "longs": 3,
      "shorts": 0,
-     "reason": "Skor +0.20 (ambang ±0.4); 2 long, 0 short, 4 flat"
+     "reason": "Skor +0.35 (ambang ±0.4); 3 long, 0 short, 3 flat"
     },
     "risk": {
      "approved": false,
@@ -4948,68 +4985,68 @@
     },
     "action": "—",
     "features": {
-     "rsi14": 58.7,
-     "atr_pct": 2.01,
-     "efficiency_ratio": 0.32,
+     "rsi14": 59.7,
+     "atr_pct": 1.9,
+     "efficiency_ratio": 0.51,
      "supertrend": "UP",
      "funding_apr_pct": 10.9,
-     "oi_change_24h_pct": -0.93,
-     "fear_greed": 12,
-     "book_imbalance": -0.02,
+     "oi_change_24h_pct": 1.58,
+     "fear_greed": 13,
+     "book_imbalance": 0.051,
      "spread_bps": 0.21,
-     "roc20_pct": 6.75
+     "roc20_pct": 9.89
     },
-    "source": "Gonka · zai-org/GLM-5.3-Flash"
+    "source": "Cadangan · aturan"
    },
    "ETH": {
     "coin": "ETH",
-    "ts": 1797711007,
-    "price": 1542.35,
+    "ts": 1797731868,
+    "price": 1563.25,
     "votes": {
      "trend": {
       "dir": "flat",
       "conf": 0.5,
-      "reason": "EMA20 di atas EMA50, supertrend UP, mendekati EMA200",
-      "source": "llm"
+      "reason": "Tren campur (Supertrend vs EMA200 berlawanan)",
+      "source": "rule"
      },
      "momentum": {
       "dir": "long",
-      "conf": 0.85,
-      "reason": "ROC 12% kuat, RSI 63, MACD positif",
-      "source": "llm"
+      "conf": 0.9,
+      "reason": "RSI 65.6, MACD positif, ROC20 +19.0%",
+      "source": "rule"
      },
      "regime": {
-      "dir": "flat",
-      "conf": 0.55,
-      "reason": "ER 0.35 masih choppy, belum tren sehat",
-      "source": "llm"
+      "dir": "long",
+      "conf": 0.85,
+      "reason": "Rezim trending (ER 0.57), ikut arah 20 bar",
+      "source": "rule"
      },
      "funding": {
       "dir": "flat",
-      "conf": 0.45,
-      "reason": "Funding 10.9% APR, premium negatif, netral",
-      "source": "llm"
+      "conf": 0.3,
+      "reason": "Funding netral (11%/thn)",
+      "source": "rule"
      },
      "sentiment": {
       "dir": "long",
       "conf": 0.55,
-      "reason": "Fear ekstrem 12 naik dari 10, kontrarian long",
-      "source": "llm"
+      "reason": "Extreme fear (13): kontrarian beli",
+      "source": "rule"
      },
      "liquidity": {
       "dir": "flat",
-      "conf": 0.4,
-      "reason": "Imbalance sedikit negatif, spread melebar, depth dalam",
-      "source": "llm"
+      "conf": 0.3,
+      "reason": "Likuiditas seimbang",
+      "source": "rule"
      }
     },
     "coordinator": {
      "direction": "flat",
-     "score": 0.225,
-     "confidence": 0.28,
-     "longs": 2,
+     "score": 0.362,
+     "confidence": 0.45,
+     "longs": 3,
      "shorts": 0,
-     "reason": "Skor +0.23 (ambang ±0.4); 2 long, 0 short, 4 flat"
+     "reason": "Skor +0.36 (ambang ±0.4); 3 long, 0 short, 3 flat"
     },
     "risk": {
      "approved": false,
@@ -5019,132 +5056,21 @@
     },
     "action": "HOLD",
     "features": {
-     "rsi14": 62.9,
-     "atr_pct": 2.47,
-     "efficiency_ratio": 0.35,
+     "rsi14": 65.6,
+     "atr_pct": 2.36,
+     "efficiency_ratio": 0.57,
      "supertrend": "UP",
      "funding_apr_pct": 10.9,
-     "oi_change_24h_pct": -0.36,
-     "fear_greed": 12,
-     "book_imbalance": -0.041,
-     "spread_bps": 0.65,
-     "roc20_pct": 12.21
+     "oi_change_24h_pct": -2.28,
+     "fear_greed": 13,
+     "book_imbalance": -0.034,
+     "spread_bps": 0.64,
+     "roc20_pct": 18.97
     },
-    "source": "Gonka · zai-org/GLM-5.3-Flash"
+    "source": "Cadangan · aturan"
    }
   },
   "decisions": [
-   {
-    "ts": 1793814868,
-    "coin": "SOL",
-    "dir": "flat",
-    "score": 0.105,
-    "approved": false,
-    "veto": "Koordinator: flat (tidak ada sinyal cukup kuat)",
-    "action": "—",
-    "price": 95.8095,
-    "votes": {
-     "trend": [
-      "flat",
-      0.5
-     ],
-     "momentum": [
-      "long",
-      0.55
-     ],
-     "regime": [
-      "flat",
-      0.65
-     ],
-     "funding": [
-      "flat",
-      0.5
-     ],
-     "sentiment": [
-      "long",
-      0.3
-     ],
-     "liquidity": [
-      "short",
-      0.35
-     ]
-    },
-    "source": "Gonka · zai-org/GLM-5.3-Flash"
-   },
-   {
-    "ts": 1793814868,
-    "coin": "BTC",
-    "dir": "flat",
-    "score": 0.23,
-    "approved": false,
-    "veto": "Koordinator: flat (tidak ada sinyal cukup kuat)",
-    "action": "—",
-    "price": 80381.5,
-    "votes": {
-     "trend": [
-      "flat",
-      0.5
-     ],
-     "momentum": [
-      "long",
-      0.7
-     ],
-     "regime": [
-      "flat",
-      0.5
-     ],
-     "funding": [
-      "long",
-      0.4
-     ],
-     "sentiment": [
-      "long",
-      0.3
-     ],
-     "liquidity": [
-      "flat",
-      0.4
-     ]
-    },
-    "source": "Gonka · zai-org/GLM-5.3-Flash"
-   },
-   {
-    "ts": 1793814868,
-    "coin": "ETH",
-    "dir": "long",
-    "score": 0.542,
-    "approved": true,
-    "veto": null,
-    "action": "OPEN LONG",
-    "price": 2427.25,
-    "votes": {
-     "trend": [
-      "long",
-      0.7
-     ],
-     "momentum": [
-      "long",
-      0.65
-     ],
-     "regime": [
-      "long",
-      0.7
-     ],
-     "funding": [
-      "long",
-      0.45
-     ],
-     "sentiment": [
-      "long",
-      0.3
-     ],
-     "liquidity": [
-      "flat",
-      0.4
-     ]
-    },
-    "source": "Gonka · zai-org/GLM-5.3-Flash"
-   },
    {
     "ts": 1793835011,
     "coin": "SOL",
@@ -13913,6 +13839,117 @@
      ]
     },
     "source": "Gonka · zai-org/GLM-5.3-Flash"
+   },
+   {
+    "ts": 1797731868,
+    "coin": "SOL",
+    "dir": "flat",
+    "score": 0.394,
+    "approved": false,
+    "veto": "Koordinator: flat (tidak ada sinyal cukup kuat)",
+    "action": "HOLD",
+    "price": 60.055,
+    "votes": {
+     "trend": [
+      "flat",
+      0.5
+     ],
+     "momentum": [
+      "long",
+      0.9
+     ],
+     "regime": [
+      "long",
+      0.85
+     ],
+     "funding": [
+      "flat",
+      0.3
+     ],
+     "sentiment": [
+      "long",
+      0.55
+     ],
+     "liquidity": [
+      "long",
+      0.31
+     ]
+    },
+    "source": "Cadangan · aturan"
+   },
+   {
+    "ts": 1797731868,
+    "coin": "BTC",
+    "dir": "flat",
+    "score": 0.348,
+    "approved": false,
+    "veto": "Koordinator: flat (tidak ada sinyal cukup kuat)",
+    "action": "—",
+    "price": 47007.5,
+    "votes": {
+     "trend": [
+      "flat",
+      0.5
+     ],
+     "momentum": [
+      "long",
+      0.83
+     ],
+     "regime": [
+      "long",
+      0.85
+     ],
+     "funding": [
+      "flat",
+      0.3
+     ],
+     "sentiment": [
+      "long",
+      0.55
+     ],
+     "liquidity": [
+      "flat",
+      0.3
+     ]
+    },
+    "source": "Cadangan · aturan"
+   },
+   {
+    "ts": 1797731868,
+    "coin": "ETH",
+    "dir": "flat",
+    "score": 0.362,
+    "approved": false,
+    "veto": "Koordinator: flat (tidak ada sinyal cukup kuat)",
+    "action": "HOLD",
+    "price": 1563.25,
+    "votes": {
+     "trend": [
+      "flat",
+      0.5
+     ],
+     "momentum": [
+      "long",
+      0.9
+     ],
+     "regime": [
+      "long",
+      0.85
+     ],
+     "funding": [
+      "flat",
+      0.3
+     ],
+     "sentiment": [
+      "long",
+      0.55
+     ],
+     "liquidity": [
+      "flat",
+      0.3
+     ]
+    },
+    "source": "Cadangan · aturan"
    }
   ],
   "equity": [
@@ -14755,6 +14792,11 @@
     "t": 1797721579,
     "eq": 242.06,
     "hold": 149.96
+   },
+   {
+    "t": 1797731868,
+    "eq": 241.97,
+    "hold": 149.76
    }
   ],
   "hold": {
@@ -14767,10 +14809,6 @@
   },
   "oi_hist": {
    "SOL": [
-    [
-     1796432416,
-     4154945.3399999994
-    ],
     [
      1796461745,
      4005776.6999999983
@@ -14926,13 +14964,13 @@
     [
      1797721579,
      4665297.82
+    ],
+    [
+     1797731868,
+     4678254.519999999
     ]
    ],
    "BTC": [
-    [
-     1796432416,
-     47504.23448
-    ],
     [
      1796461745,
      52318.2484400002
@@ -15088,13 +15126,13 @@
     [
      1797721579,
      47655.59594
+    ],
+    [
+     1797731868,
+     47849.92406
     ]
    ],
    "ETH": [
-    [
-     1796432416,
-     752021.2171999994
-    ],
     [
      1796461745,
      745191.0801999994
@@ -15250,45 +15288,49 @@
     [
      1797721579,
      766941.7132
+    ],
+    [
+     1797731868,
+     770285.2306000006
     ]
    ]
   },
   "last_check": {
-   "SOL": 1797721579,
-   "BTC": 1797721579,
-   "ETH": 1797721579
+   "SOL": 1797731868,
+   "BTC": 1797731868,
+   "ETH": 1797731868
   },
   "reset_done": "",
   "fng": {
-   "value": 12,
-   "prev": 10,
+   "value": 13,
+   "prev": 12,
    "label": "Extreme Fear"
   },
   "llm": {
-   "source": "Gonka · zai-org/GLM-5.3-Flash",
-   "error": null,
-   "ts": 1797711007
+   "source": "Cadangan · aturan",
+   "error": "gonka:zai-org/GLM-5.3-Flash -> TimeoutError: The read operation timed out",
+   "ts": 1797731868
   },
   "prices": {
-   "BTC": 47123.5,
-   "ETH": 1561.8,
-   "SOL": 60.2155
+   "BTC": 47007.5,
+   "ETH": 1563.25,
+   "SOL": 60.055
   },
-  "prices_at": "2026-12-19T23:06:19Z",
+  "prices_at": "2026-12-20T01:57:48Z",
   "summary": {
-   "equity": 242.06,
+   "equity": 241.97,
    "start": 250.0,
-   "pnl_usd": -7.94,
-   "pnl_pct": -3.18,
-   "hold_equity": 149.96,
+   "pnl_usd": -8.03,
+   "pnl_pct": -3.21,
+   "hold_equity": 149.76,
    "balance": 242.21,
    "used_margin": 92.24,
    "fees": 1.05,
    "funding": -0.62,
    "trades": 19,
    "open": 2,
-   "daily_loss_pct": -0.41,
-   "total_loss_pct": 3.18,
+   "daily_loss_pct": -0.37,
+   "total_loss_pct": 3.21,
    "kill": null,
    "daily_block": null,
    "per_pair": {
@@ -15296,7 +15338,7 @@
      "realized": -3.26,
      "trades": 5,
      "wins": 2,
-     "unrealized": -0.09,
+     "unrealized": -0.05,
      "win_rate": 40.0
     },
     "BTC": {
@@ -15310,7 +15352,7 @@
      "realized": 5.04,
      "trades": 5,
      "wins": 4,
-     "unrealized": -0.07,
+     "unrealized": -0.2,
      "win_rate": 80.0
     }
    }
